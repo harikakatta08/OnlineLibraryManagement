@@ -1,0 +1,116 @@
+/* ---------- Top Navigation ---------- */
+.mainnav {
+  height: 100px;
+  background-color: #383f47;
+  color: aliceblue;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 0 20px;
+}
+
+.img {
+  height: 60px;
+  margin-top: 15px;
+}
+
+/* ---------- Buttons ---------- */
+.btnn {
+  background-color: #4fc3f7;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.btnn:hover {
+  background-color: #383f47;
+  color: white;
+  box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease;
+}
+
+/* ---------- Search Bar ---------- */
+.searchbar {
+  padding: 10px 15px;
+  width: 500px;
+  border: 1px solid #ced4da;
+  border-radius: 25px;
+  font-size: 1rem;
+  outline: none;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.searchbar::placeholder {
+  color: #6c757d;
+}
+
+.searchbar:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+/* ---------- Book Grid Container ---------- */
+.books-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 20px;
+  padding: 20px;
+}
+
+.book-card {
+  width: 250px;
+  border: 1px solid #ddd;
+  padding: 5px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* ---------- Mobile View ---------- */
+@media (max-width: 768px) {
+  .mainnav {
+    flex-direction: column;
+    align-items: flex-start;
+    height: auto;
+    padding: 10px;
+  }
+
+  .img {
+    margin: 10px auto;
+  }
+
+  .searchbar {
+    width: 90%;
+    margin: 10px auto;
+  }
+
+  .books-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 10px;
+  }
+
+  .book-card {
+    width: 90%;
+    max-width: 300px;
+  }
+
+  .book-card img {
+    width: 100% !important;
+    height: auto !important;
+    display: block;
+    margin: 0 auto;
+  }
+
+  .book-card button {
+    display: block;
+    margin: 10px auto;
+  }
+}

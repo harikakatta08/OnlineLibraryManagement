@@ -1,0 +1,53 @@
+/* --- Desktop & Tablet Layout: Side-by-side Books --- */
+.books-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+/* --- Mobile Layout: Stack Books Vertically --- */
+@media (max-width: 768px) {
+  .books-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .books-container > div {
+    width: 90% !important;
+    max-width: 300px;
+  }
+
+  .books-container img {
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 auto;
+    display: block;
+  }
+
+  .books-container button {
+    display: block;
+    margin: 10px auto;
+  }
+}
+/* Default for desktop */
+.books-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+  .books-container {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .book-card {
+    width: 100%;
+    margin-bottom: 16px;
+  }
+}
